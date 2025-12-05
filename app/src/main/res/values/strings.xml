@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">app-4</string>
+    <string name="txt_main">Главная</string>
+    <string name="txt_plainText">Напиши что-то</string>
+    <string name="txt_btn_change_act">Тык, чтобы перейти</string>
+    <string name="txt_act2">Не главная</string>
+    <string name="developer">
+        ИКТБ-48м:\n
+        1. Калмыков Азамат\n
+        2. Пимашин Егор\n
+        3. Теряев Михаил\n
+    </string>
+</resources>
